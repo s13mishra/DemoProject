@@ -42,7 +42,7 @@ public class SpecBuilderTest {
 		Response res = given().spec(req).body(a)
 				.when().post("/maps/api/place/add/json")
 				.then().log().all().spec(resSpec).extract().response();
-		
+		System.out.println("new changes");
 		
 		
 
